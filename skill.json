@@ -1,0 +1,17 @@
+{
+  "name": "result-story-wechat-article",
+  "display_name": "结果故事型公众号文章 Skill",
+  "description": "将原始文案改写成结果故事型公众号长文，并生成手机端 HTML/CSS/JS 排版稿。",
+  "version": "1.0.0",
+  "language": "zh-CN",
+  "entry": "SKILL.md",
+  "templates": [
+    "templates/result_story_wechat_template.html"
+  ],
+  "triggers": [
+    "启动结果故事型公众号 Skill",
+    "按这个 Skill 改",
+    "直接给我排版 HTML",
+    "做成公众号结果故事型文章"
+  ]
+}
